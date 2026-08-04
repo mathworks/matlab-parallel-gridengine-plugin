@@ -18,3 +18,8 @@ accounting_summary  TRUE
 #master_forks_slaves FALSE
 #per_pe_task_prolog  NONE
 #per_pe_task_epilog  NONE
+
+# Uncomment the following for Open Cluster Scheduler or Gridware Cluster Scheduler
+#ign_sreq_on_mhost    FALSE
+#daemon_forks_slaves FALSE
+#master_forks_slaves FALSE
